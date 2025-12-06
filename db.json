@@ -1,0 +1,310 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Demo User",
+      "email": "demo@rhythmtunes.com",
+      "playlists": [
+        1
+      ]
+    },
+    {
+      "id": "18b8",
+      "name": "Noor",
+      "email": "nooriyaz27@gmail.com",
+      "playlists": []
+    },
+    {
+      "id": "8dde",
+      "name": "Professor",
+      "email": "professor@gmail.com",
+      "playlists": []
+    },
+    {
+      "id": "1a72",
+      "name": "Jo",
+      "email": "nigga@gmail.com",
+      "playlists": []
+    }
+  ],
+  "songs": [
+    {
+      "id": "1",
+      "title": "Sunrise Groove",
+      "artist": "Aurora Beats",
+      "album": "Morning Light",
+      "albumArtUrl": "https://picsum.photos/400/400?random=1",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "duration": 215,
+      "genre": "Electronic",
+      "released": "2024-11-01"
+    },
+    {
+      "id": "2",
+      "title": "Midnight Drive",
+      "artist": "City Echoes",
+      "album": "Nocturne",
+      "albumArtUrl": "https://picsum.photos/400/400?random=2",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "duration": 189,
+      "genre": "Synthwave",
+      "released": "2024-06-21"
+    },
+    {
+      "id": "3",
+      "title": "Ocean Waves",
+      "artist": "Coastal Vibes",
+      "album": "Seaside Dreams",
+      "albumArtUrl": "https://picsum.photos/400/400?random=3",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "duration": 245,
+      "genre": "Ambient",
+      "released": "2024-09-15"
+    },
+    {
+      "id": "4",
+      "title": "Electric Storm",
+      "artist": "Thunder Road",
+      "album": "Power Surge",
+      "albumArtUrl": "https://picsum.photos/400/400?random=4",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "duration": 198,
+      "genre": "Rock",
+      "released": "2024-07-10"
+    },
+    {
+      "id": "5",
+      "title": "Jazz Nights",
+      "artist": "Smooth Operators",
+      "album": "Urban Jazz",
+      "albumArtUrl": "https://picsum.photos/400/400?random=5",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+      "duration": 276,
+      "genre": "Jazz",
+      "released": "2024-05-20"
+    },
+    {
+      "id": "6",
+      "title": "Desert Dreams",
+      "artist": "Sand Dunes",
+      "album": "Mirage",
+      "albumArtUrl": "https://picsum.photos/400/400?random=6",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+      "duration": 203,
+      "genre": "Electronic",
+      "released": "2024-08-05"
+    },
+    {
+      "id": "7",
+      "title": "Mountain Peak",
+      "artist": "Alpine Sounds",
+      "album": "Summit",
+      "albumArtUrl": "https://picsum.photos/400/400?random=7",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+      "duration": 234,
+      "genre": "Ambient",
+      "released": "2024-10-12"
+    },
+    {
+      "id": "8",
+      "title": "City Lights",
+      "artist": "Neon Nights",
+      "album": "Urban Pulse",
+      "albumArtUrl": "https://picsum.photos/400/400?random=8",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+      "duration": 221,
+      "genre": "Synthwave",
+      "released": "2024-04-18"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "943d",
+      "name": "Top 10 Telugu",
+      "description": "",
+      "userId": "18b8",
+      "songIds": [
+        1856818179,
+        1851388336,
+        1855302854,
+        1705609011,
+        "1826025241",
+        "1851988371"
+      ],
+      "songs": [
+        {
+          "id": 1856818179,
+          "title": "Nuvvunte Chaley",
+          "artist": "Anirudh Ravichander",
+          "album": "Andhra King Taluka (Original Motion Picture Soundtrack)",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/b2/c7/a0b2c7dd-45b3-9aa0-d8b5-76b8c7859b23/8903431095404_cover.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/db/a4/38dba4c0-60e6-1038-85ce-89f7bcc030c6/mzaf_4877828508035654612.plus.aac.p.m4a",
+          "duration": 240,
+          "genre": "Telugu",
+          "released": "2025-11-27",
+          "trackId": 1856818179,
+          "collectionId": 1856817815,
+          "trackViewUrl": "https://music.apple.com/us/album/nuvvunte-chaley/1856817815?i=1856818179&uo=4"
+        },
+        {
+          "id": 1851388336,
+          "title": "Chikiri Chikiri (From \"Peddi\") [TELUGU]",
+          "artist": "A.R. Rahman, Mohit Chauhan & Balaji",
+          "album": "Chikiri Chikiri (From \"Peddi\") [TELUGU] - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/b8/61/8eb86197-d301-56f8-5f64-554863036a35/8903431148735_cover.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/5e/f7/7e5ef74e-b761-0ec0-5e7a-6f28840e73c2/mzaf_2621651335287188973.plus.aac.p.m4a",
+          "duration": 273,
+          "genre": "Telugu",
+          "released": "2025-11-07",
+          "trackId": 1851388336,
+          "collectionId": 1851388335,
+          "trackViewUrl": "https://music.apple.com/us/album/chikiri-chikiri-from-peddi-telugu/1851388335?i=1851388336&uo=4"
+        },
+        {
+          "id": 1855302854,
+          "title": "Rebel Saab (From \"The Rajasaab\") - TELUGU",
+          "artist": "Thaman S., Sanjith Hegde, Blaaze & Ramajogayya Sastry",
+          "album": "Rebel Saab (From \"The Rajasaab\") - TELUGU - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/23/be/0f23be98-fcb1-88e5-9947-1049ae2d1be2/8903431157126_cover.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/c2/98/07c29894-d250-c783-6a3f-a30a5c8001cc/mzaf_18262039697325153670.plus.aac.p.m4a",
+          "duration": 221,
+          "genre": "Telugu",
+          "released": "2025-11-23",
+          "trackId": 1855302854,
+          "collectionId": 1855302853,
+          "trackViewUrl": "https://music.apple.com/us/album/rebel-saab-from-the-rajasaab-telugu/1855302853?i=1855302854&uo=4"
+        },
+        {
+          "id": 1705609011,
+          "title": "Hungry Cheetah (From \"They Call Him OG\")",
+          "artist": "Thaman S.",
+          "album": "Hungry Cheetah (From \"They Call Him OG\") - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/56/f8/2756f83d-180c-6de2-2d8c-500d1bda3ec6/196871444989.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/55/12/48/55124874-ee8e-eae4-966b-b2ec1054c14f/mzaf_5479392496924546923.plus.aac.p.m4a",
+          "duration": 119,
+          "genre": "Telugu",
+          "released": "2023-09-03",
+          "trackId": 1705609011,
+          "collectionId": 1705609007,
+          "trackViewUrl": "https://music.apple.com/us/album/hungry-cheetah-from-they-call-him-og/1705609007?i=1705609011&uo=4"
+        },
+        {
+          "id": "1826025241",
+          "title": "Monica (From \"Coolie\") (Telugu)",
+          "artist": "Anirudh Ravichander, Sublahshini & Krishna Kanth",
+          "album": "Monica (From \"Coolie\") (Telugu) - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/3b/24/af3b241f-9814-1aa2-95a1-3109642ba0b6/199538275490.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/23/93/272393bc-fed1-b0e6-5d88-a6a7f7b76b7a/mzaf_13493847213956949046.plus.aac.p.m4a",
+          "duration": 188,
+          "genre": "Regional Indian",
+          "released": "2025-07-11",
+          "trackId": 1826025241,
+          "collectionId": 1826025239,
+          "trackViewUrl": "https://music.apple.com/us/album/monica-from-coolie-telugu/1826025239?i=1826025241&uo=4"
+        },
+        {
+          "id": "1851988371",
+          "title": "Globetrotter (From \"Varanasi\")",
+          "artist": "M.M. Keeravani, Shruti Haasan, Kaala Bhairava & Chaitanya Prasad",
+          "album": "Globetrotter (From \"Varanasi\") - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/ed/72/3aed721f-ca30-72a0-8ec2-62733a5f37d2/8903431148858_cover.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/22/52/0c22520a-7591-5e92-0e0b-07cb6aae8f6b/mzaf_9492733837266452941.plus.aac.p.m4a",
+          "duration": 215,
+          "genre": "Telugu",
+          "released": "2025-11-10",
+          "trackId": 1851988371,
+          "collectionId": 1851988370,
+          "trackViewUrl": "https://music.apple.com/us/album/globetrotter-from-varanasi/1851988370?i=1851988371&uo=4"
+        }
+      ],
+      "createdAt": "2025-11-30T04:41:09.187Z"
+    },
+    {
+      "id": "71ae",
+      "name": "Top 10 Hindi",
+      "description": "",
+      "userId": "18b8",
+      "songIds": [
+        "1786210101",
+        "1824400208",
+        "1721543292"
+      ],
+      "songs": [
+        {
+          "id": "1786210101",
+          "title": "Finding Her",
+          "artist": "Kushagra & Bharath",
+          "album": "Finding Her - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/4f/58/0e4f5828-64f8-26d5-ebde-661b6fee89fe/5034644353067.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/6e/47/a26e4786-7fc7-3419-75d1-93f886ce6891/mzaf_5617098796790614237.plus.aac.p.m4a",
+          "duration": 207,
+          "genre": "Indian Pop",
+          "released": "2025-01-29",
+          "trackId": 1786210101,
+          "collectionId": 1786210100,
+          "trackViewUrl": "https://music.apple.com/us/album/finding-her/1786210100?i=1786210101&uo=4"
+        },
+        {
+          "id": "1824400208",
+          "title": "Saiyaara",
+          "artist": "Tanishk Bagchi, Faheem Abdullah, Arslan Nizami & Irshad Kamil",
+          "album": "Saiyaara (Original Motion Picture Soundtrack)",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/6a/a3/c66aa366-4522-14b8-c629-7cfee5422fc0/Saiyaara_Album_Cover.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/ad/77/06ad77c6-a205-9ac6-f950-e6287b1c55e3/mzaf_10399589184615327384.plus.aac.p.m4a",
+          "duration": 370,
+          "genre": "Bollywood",
+          "released": "2025-06-03",
+          "trackId": 1824400208,
+          "collectionId": 1824400207,
+          "trackViewUrl": "https://music.apple.com/us/album/saiyaara/1824400207?i=1824400208&uo=4"
+        },
+        {
+          "id": "1721543292",
+          "title": "Sahiba",
+          "artist": "Aditya Rikhari",
+          "album": "Sahiba - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/1b/74/7f1b7432-f87c-2737-8c34-562806709d43/8903431975140_cover.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/79/e7/c379e79b-57fa-3d99-13fe-432f2b1e7b3e/mzaf_10186186401898037311.plus.aac.p.m4a",
+          "duration": 190,
+          "genre": "Indian Pop",
+          "released": "2023-12-19",
+          "trackId": 1721543292,
+          "collectionId": 1721543289,
+          "trackViewUrl": "https://music.apple.com/us/album/sahiba/1721543289?i=1721543292&uo=4"
+        }
+      ],
+      "createdAt": "2025-11-30T10:42:36.769Z"
+    },
+    {
+      "name": "PJ TOP 10",
+      "description": "",
+      "id": "1ba0"
+    },
+    {
+      "id": "bb14",
+      "name": "Top 10",
+      "description": "",
+      "userId": "8dde",
+      "songIds": [
+        "1853886297"
+      ],
+      "songs": [
+        {
+          "id": "1853886297",
+          "title": "Rana Kumbha (From \"Varanasi\")",
+          "artist": "M.M. Keeravani, Aditya Iyengar & Chaitanya Prasad",
+          "album": "Rana Kumbha (From \"Varanasi\") - Single",
+          "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/14/c8/8a14c8e1-4fb6-bbb8-4995-b31ce1f112da/8903431156709_cover.jpg/400x400bb.jpg",
+          "audioUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/6f/13/476f1309-d626-2ffa-83b6-d73580dc7e7f/mzaf_12351133008492422176.plus.aac.p.m4a",
+          "duration": 100,
+          "genre": "Telugu",
+          "released": "2025-11-18",
+          "trackId": 1853886297,
+          "collectionId": 1853886295,
+          "trackViewUrl": "https://music.apple.com/us/album/rana-kumbha-from-varanasi/1853886295?i=1853886297&uo=4"
+        }
+      ],
+      "createdAt": "2025-12-02T04:24:33.115Z"
+    }
+  ]
+}
